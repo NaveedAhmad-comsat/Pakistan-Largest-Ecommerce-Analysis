@@ -1,6 +1,3 @@
-# Pakistan-Largest-Ecommerce-Analysis
-
-
 <div align="center">
 
 # Pakistan E-Commerce Analysis
